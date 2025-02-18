@@ -1,9 +1,15 @@
-User Story Mapping:
+# User Story Mapping:
 
-https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=3-1739452924902
+* [User Story Mapping (Mural)](https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=3-1739452924902)
 
+![image](https://github.com/user-attachments/assets/03fdb3d8-5d75-43ff-8766-972d2d11c934)
 
-Persona's:
+# Persona's:
 
-https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=0-1739452946760
-https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=1-1739452946760
+* [Persona 1 (Mural)](https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=0-1739452946760)
+
+![image](https://github.com/user-attachments/assets/2d0b0d4f-52ee-40e4-b4e5-ec12f81e1eca)
+
+* [Persona 2 (Mural)](https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=1-1739452946760)
+
+![image](https://github.com/user-attachments/assets/f08dd67b-9084-4eef-952a-61aa57fdc601)
