@@ -13,3 +13,7 @@
 * [Persona 2 (Mural)](https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=1-1739452946760)
 
 ![image](https://github.com/user-attachments/assets/f08dd67b-9084-4eef-952a-61aa57fdc601)
+
+* [Persona 3](https://app.mural.co/t/hivetyrand9889/m/hivetyrand9889/1710511469186/f9b1a8fd1b957ba468dc68224fed2c366086edfc?wid=2-1742483953141)
+
+![image](https://github.com/user-attachments/assets/3cc812db-0b5b-484c-af8b-46e894efceed)
